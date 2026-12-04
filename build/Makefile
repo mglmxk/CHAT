@@ -230,6 +230,84 @@ check_layers/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/check_layers.dir/build.make CMakeFiles/check_layers.dir/build
 .PHONY : check_layers/fast
 
+#=============================================================================
+# Target rules for targets named deadlock_demo
+
+# Build rule for target.
+deadlock_demo: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 deadlock_demo
+.PHONY : deadlock_demo
+
+# fast build rule for target.
+deadlock_demo/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_demo.dir/build.make CMakeFiles/deadlock_demo.dir/build
+.PHONY : deadlock_demo/fast
+
+#=============================================================================
+# Target rules for targets named deadlock_test
+
+# Build rule for target.
+deadlock_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 deadlock_test
+.PHONY : deadlock_test
+
+# fast build rule for target.
+deadlock_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_test.dir/build.make CMakeFiles/deadlock_test.dir/build
+.PHONY : deadlock_test/fast
+
+#=============================================================================
+# Target rules for targets named thread_pool_test
+
+# Build rule for target.
+thread_pool_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 thread_pool_test
+.PHONY : thread_pool_test
+
+# fast build rule for target.
+thread_pool_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/thread_pool_test.dir/build.make CMakeFiles/thread_pool_test.dir/build
+.PHONY : thread_pool_test/fast
+
+#=============================================================================
+# Target rules for targets named session_reaper_test
+
+# Build rule for target.
+session_reaper_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 session_reaper_test
+.PHONY : session_reaper_test
+
+# fast build rule for target.
+session_reaper_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/session_reaper_test.dir/build.make CMakeFiles/session_reaper_test.dir/build
+.PHONY : session_reaper_test/fast
+
+#=============================================================================
+# Target rules for targets named archive_test
+
+# Build rule for target.
+archive_test: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 archive_test
+.PHONY : archive_test
+
+# fast build rule for target.
+archive_test/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/archive_test.dir/build.make CMakeFiles/archive_test.dir/build
+.PHONY : archive_test/fast
+
+#=============================================================================
+# Target rules for targets named benchmark_mt
+
+# Build rule for target.
+benchmark_mt: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 benchmark_mt
+.PHONY : benchmark_mt
+
+# fast build rule for target.
+benchmark_mt/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/benchmark_mt.dir/build.make CMakeFiles/benchmark_mt.dir/build
+.PHONY : benchmark_mt/fast
+
 application/src/chat_app.o: application/src/chat_app.cpp.o
 .PHONY : application/src/chat_app.o
 
@@ -278,6 +356,30 @@ apps/benchmark.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/benchmark.dir/build.make CMakeFiles/benchmark.dir/apps/benchmark.cpp.s
 .PHONY : apps/benchmark.cpp.s
 
+apps/benchmark_mt.o: apps/benchmark_mt.cpp.o
+.PHONY : apps/benchmark_mt.o
+
+# target to build an object file
+apps/benchmark_mt.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/benchmark_mt.dir/build.make CMakeFiles/benchmark_mt.dir/apps/benchmark_mt.cpp.o
+.PHONY : apps/benchmark_mt.cpp.o
+
+apps/benchmark_mt.i: apps/benchmark_mt.cpp.i
+.PHONY : apps/benchmark_mt.i
+
+# target to preprocess a source file
+apps/benchmark_mt.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/benchmark_mt.dir/build.make CMakeFiles/benchmark_mt.dir/apps/benchmark_mt.cpp.i
+.PHONY : apps/benchmark_mt.cpp.i
+
+apps/benchmark_mt.s: apps/benchmark_mt.cpp.s
+.PHONY : apps/benchmark_mt.s
+
+# target to generate assembly for a file
+apps/benchmark_mt.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/benchmark_mt.dir/build.make CMakeFiles/benchmark_mt.dir/apps/benchmark_mt.cpp.s
+.PHONY : apps/benchmark_mt.cpp.s
+
 apps/chat_cli.o: apps/chat_cli.cpp.o
 .PHONY : apps/chat_cli.o
 
@@ -325,6 +427,30 @@ apps/chat_tail.s: apps/chat_tail.cpp.s
 apps/chat_tail.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tail.dir/build.make CMakeFiles/chat_tail.dir/apps/chat_tail.cpp.s
 .PHONY : apps/chat_tail.cpp.s
+
+apps/deadlock_demo.o: apps/deadlock_demo.cpp.o
+.PHONY : apps/deadlock_demo.o
+
+# target to build an object file
+apps/deadlock_demo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_demo.dir/build.make CMakeFiles/deadlock_demo.dir/apps/deadlock_demo.cpp.o
+.PHONY : apps/deadlock_demo.cpp.o
+
+apps/deadlock_demo.i: apps/deadlock_demo.cpp.i
+.PHONY : apps/deadlock_demo.i
+
+# target to preprocess a source file
+apps/deadlock_demo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_demo.dir/build.make CMakeFiles/deadlock_demo.dir/apps/deadlock_demo.cpp.i
+.PHONY : apps/deadlock_demo.cpp.i
+
+apps/deadlock_demo.s: apps/deadlock_demo.cpp.s
+.PHONY : apps/deadlock_demo.s
+
+# target to generate assembly for a file
+apps/deadlock_demo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_demo.dir/build.make CMakeFiles/deadlock_demo.dir/apps/deadlock_demo.cpp.s
+.PHONY : apps/deadlock_demo.cpp.s
 
 domain/src/event_serializer.o: domain/src/event_serializer.cpp.o
 .PHONY : domain/src/event_serializer.o
@@ -422,6 +548,102 @@ infrastructure/src/kafka_producer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/infrastructure.dir/build.make CMakeFiles/infrastructure.dir/infrastructure/src/kafka_producer.cpp.s
 .PHONY : infrastructure/src/kafka_producer.cpp.s
 
+infrastructure/src/session_reaper.o: infrastructure/src/session_reaper.cpp.o
+.PHONY : infrastructure/src/session_reaper.o
+
+# target to build an object file
+infrastructure/src/session_reaper.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/infrastructure.dir/build.make CMakeFiles/infrastructure.dir/infrastructure/src/session_reaper.cpp.o
+.PHONY : infrastructure/src/session_reaper.cpp.o
+
+infrastructure/src/session_reaper.i: infrastructure/src/session_reaper.cpp.i
+.PHONY : infrastructure/src/session_reaper.i
+
+# target to preprocess a source file
+infrastructure/src/session_reaper.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/infrastructure.dir/build.make CMakeFiles/infrastructure.dir/infrastructure/src/session_reaper.cpp.i
+.PHONY : infrastructure/src/session_reaper.cpp.i
+
+infrastructure/src/session_reaper.s: infrastructure/src/session_reaper.cpp.s
+.PHONY : infrastructure/src/session_reaper.s
+
+# target to generate assembly for a file
+infrastructure/src/session_reaper.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/infrastructure.dir/build.make CMakeFiles/infrastructure.dir/infrastructure/src/session_reaper.cpp.s
+.PHONY : infrastructure/src/session_reaper.cpp.s
+
+infrastructure/src/sharded_engine.o: infrastructure/src/sharded_engine.cpp.o
+.PHONY : infrastructure/src/sharded_engine.o
+
+# target to build an object file
+infrastructure/src/sharded_engine.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/infrastructure.dir/build.make CMakeFiles/infrastructure.dir/infrastructure/src/sharded_engine.cpp.o
+.PHONY : infrastructure/src/sharded_engine.cpp.o
+
+infrastructure/src/sharded_engine.i: infrastructure/src/sharded_engine.cpp.i
+.PHONY : infrastructure/src/sharded_engine.i
+
+# target to preprocess a source file
+infrastructure/src/sharded_engine.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/infrastructure.dir/build.make CMakeFiles/infrastructure.dir/infrastructure/src/sharded_engine.cpp.i
+.PHONY : infrastructure/src/sharded_engine.cpp.i
+
+infrastructure/src/sharded_engine.s: infrastructure/src/sharded_engine.cpp.s
+.PHONY : infrastructure/src/sharded_engine.s
+
+# target to generate assembly for a file
+infrastructure/src/sharded_engine.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/infrastructure.dir/build.make CMakeFiles/infrastructure.dir/infrastructure/src/sharded_engine.cpp.s
+.PHONY : infrastructure/src/sharded_engine.cpp.s
+
+tests/archive_test.o: tests/archive_test.cpp.o
+.PHONY : tests/archive_test.o
+
+# target to build an object file
+tests/archive_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/archive_test.dir/build.make CMakeFiles/archive_test.dir/tests/archive_test.cpp.o
+.PHONY : tests/archive_test.cpp.o
+
+tests/archive_test.i: tests/archive_test.cpp.i
+.PHONY : tests/archive_test.i
+
+# target to preprocess a source file
+tests/archive_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/archive_test.dir/build.make CMakeFiles/archive_test.dir/tests/archive_test.cpp.i
+.PHONY : tests/archive_test.cpp.i
+
+tests/archive_test.s: tests/archive_test.cpp.s
+.PHONY : tests/archive_test.s
+
+# target to generate assembly for a file
+tests/archive_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/archive_test.dir/build.make CMakeFiles/archive_test.dir/tests/archive_test.cpp.s
+.PHONY : tests/archive_test.cpp.s
+
+tests/deadlock_test.o: tests/deadlock_test.cpp.o
+.PHONY : tests/deadlock_test.o
+
+# target to build an object file
+tests/deadlock_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_test.dir/build.make CMakeFiles/deadlock_test.dir/tests/deadlock_test.cpp.o
+.PHONY : tests/deadlock_test.cpp.o
+
+tests/deadlock_test.i: tests/deadlock_test.cpp.i
+.PHONY : tests/deadlock_test.i
+
+# target to preprocess a source file
+tests/deadlock_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_test.dir/build.make CMakeFiles/deadlock_test.dir/tests/deadlock_test.cpp.i
+.PHONY : tests/deadlock_test.cpp.i
+
+tests/deadlock_test.s: tests/deadlock_test.cpp.s
+.PHONY : tests/deadlock_test.s
+
+# target to generate assembly for a file
+tests/deadlock_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/deadlock_test.dir/build.make CMakeFiles/deadlock_test.dir/tests/deadlock_test.cpp.s
+.PHONY : tests/deadlock_test.cpp.s
+
 tests/scenario_tests.o: tests/scenario_tests.cpp.o
 .PHONY : tests/scenario_tests.o
 
@@ -446,6 +668,54 @@ tests/scenario_tests.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chat_tests.dir/build.make CMakeFiles/chat_tests.dir/tests/scenario_tests.cpp.s
 .PHONY : tests/scenario_tests.cpp.s
 
+tests/session_reaper_test.o: tests/session_reaper_test.cpp.o
+.PHONY : tests/session_reaper_test.o
+
+# target to build an object file
+tests/session_reaper_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/session_reaper_test.dir/build.make CMakeFiles/session_reaper_test.dir/tests/session_reaper_test.cpp.o
+.PHONY : tests/session_reaper_test.cpp.o
+
+tests/session_reaper_test.i: tests/session_reaper_test.cpp.i
+.PHONY : tests/session_reaper_test.i
+
+# target to preprocess a source file
+tests/session_reaper_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/session_reaper_test.dir/build.make CMakeFiles/session_reaper_test.dir/tests/session_reaper_test.cpp.i
+.PHONY : tests/session_reaper_test.cpp.i
+
+tests/session_reaper_test.s: tests/session_reaper_test.cpp.s
+.PHONY : tests/session_reaper_test.s
+
+# target to generate assembly for a file
+tests/session_reaper_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/session_reaper_test.dir/build.make CMakeFiles/session_reaper_test.dir/tests/session_reaper_test.cpp.s
+.PHONY : tests/session_reaper_test.cpp.s
+
+tests/thread_pool_test.o: tests/thread_pool_test.cpp.o
+.PHONY : tests/thread_pool_test.o
+
+# target to build an object file
+tests/thread_pool_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/thread_pool_test.dir/build.make CMakeFiles/thread_pool_test.dir/tests/thread_pool_test.cpp.o
+.PHONY : tests/thread_pool_test.cpp.o
+
+tests/thread_pool_test.i: tests/thread_pool_test.cpp.i
+.PHONY : tests/thread_pool_test.i
+
+# target to preprocess a source file
+tests/thread_pool_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/thread_pool_test.dir/build.make CMakeFiles/thread_pool_test.dir/tests/thread_pool_test.cpp.i
+.PHONY : tests/thread_pool_test.cpp.i
+
+tests/thread_pool_test.s: tests/thread_pool_test.cpp.s
+.PHONY : tests/thread_pool_test.s
+
+# target to generate assembly for a file
+tests/thread_pool_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/thread_pool_test.dir/build.make CMakeFiles/thread_pool_test.dir/tests/thread_pool_test.cpp.s
+.PHONY : tests/thread_pool_test.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -457,24 +727,36 @@ help:
 	@echo "... test"
 	@echo "... check_layers"
 	@echo "... application"
+	@echo "... archive_test"
 	@echo "... benchmark"
+	@echo "... benchmark_mt"
 	@echo "... chat_cli"
 	@echo "... chat_tail"
 	@echo "... chat_tests"
+	@echo "... deadlock_demo"
+	@echo "... deadlock_test"
 	@echo "... domain"
 	@echo "... infrastructure"
+	@echo "... session_reaper_test"
+	@echo "... thread_pool_test"
 	@echo "... application/src/chat_app.o"
 	@echo "... application/src/chat_app.i"
 	@echo "... application/src/chat_app.s"
 	@echo "... apps/benchmark.o"
 	@echo "... apps/benchmark.i"
 	@echo "... apps/benchmark.s"
+	@echo "... apps/benchmark_mt.o"
+	@echo "... apps/benchmark_mt.i"
+	@echo "... apps/benchmark_mt.s"
 	@echo "... apps/chat_cli.o"
 	@echo "... apps/chat_cli.i"
 	@echo "... apps/chat_cli.s"
 	@echo "... apps/chat_tail.o"
 	@echo "... apps/chat_tail.i"
 	@echo "... apps/chat_tail.s"
+	@echo "... apps/deadlock_demo.o"
+	@echo "... apps/deadlock_demo.i"
+	@echo "... apps/deadlock_demo.s"
 	@echo "... domain/src/event_serializer.o"
 	@echo "... domain/src/event_serializer.i"
 	@echo "... domain/src/event_serializer.s"
@@ -487,9 +769,27 @@ help:
 	@echo "... infrastructure/src/kafka_producer.o"
 	@echo "... infrastructure/src/kafka_producer.i"
 	@echo "... infrastructure/src/kafka_producer.s"
+	@echo "... infrastructure/src/session_reaper.o"
+	@echo "... infrastructure/src/session_reaper.i"
+	@echo "... infrastructure/src/session_reaper.s"
+	@echo "... infrastructure/src/sharded_engine.o"
+	@echo "... infrastructure/src/sharded_engine.i"
+	@echo "... infrastructure/src/sharded_engine.s"
+	@echo "... tests/archive_test.o"
+	@echo "... tests/archive_test.i"
+	@echo "... tests/archive_test.s"
+	@echo "... tests/deadlock_test.o"
+	@echo "... tests/deadlock_test.i"
+	@echo "... tests/deadlock_test.s"
 	@echo "... tests/scenario_tests.o"
 	@echo "... tests/scenario_tests.i"
 	@echo "... tests/scenario_tests.s"
+	@echo "... tests/session_reaper_test.o"
+	@echo "... tests/session_reaper_test.i"
+	@echo "... tests/session_reaper_test.s"
+	@echo "... tests/thread_pool_test.o"
+	@echo "... tests/thread_pool_test.i"
+	@echo "... tests/thread_pool_test.s"
 .PHONY : help
 
 

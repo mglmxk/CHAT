@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/benchmark_mt.dir/link.d CMakeFiles/benchmark_mt.dir/apps/benchmark_mt.cpp.o -o benchmark_mt  libinfrastructure.a libapplication.a libdomain.a /usr/lib/x86_64-linux-gnu/librdkafka.so

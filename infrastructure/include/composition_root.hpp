@@ -4,6 +4,8 @@
 #include "ports/log_sink.hpp"
 #include "ports/presenter.hpp"
 #include "ports/event_publisher.hpp"
+#include "ports/archiver.hpp"      
+#include "thread_pool.hpp"         
 #include "message_factory.hpp"
 #include <memory>
 #include <string>
@@ -23,6 +25,8 @@ struct AppComponents {
     std::unique_ptr<IEventPublisher> publisher;
     std::unique_ptr<MessageFactory> factory;
     std::unique_ptr<IChatStore> engine;
+    std::unique_ptr<ThreadPool> pool;
+    std::unique_ptr<IArchiver> archiver;
     std::unique_ptr<ChatApp> app;
     std::string events_mode;
 };

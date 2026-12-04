@@ -7,6 +7,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /home/vboxuser/Desktop/CHAT/application/include/command_registry.hpp \
   /home/vboxuser/Desktop/CHAT/application/include/function_traits.hpp \
   /home/vboxuser/Desktop/CHAT/application/include/lexer.hpp \
+  /home/vboxuser/Desktop/CHAT/application/include/ports/archiver.hpp \
   /home/vboxuser/Desktop/CHAT/application/include/ports/presenter.hpp \
   /home/vboxuser/Desktop/CHAT/domain/include/chat_errors.hpp \
   /home/vboxuser/Desktop/CHAT/domain/include/event_envelope.hpp \
@@ -29,6 +30,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/asm-generic/posix_types.h \
   /usr/include/asm-generic/types.h \
   /usr/include/c++/13/array \
+  /usr/include/c++/13/atomic \
   /usr/include/c++/13/backward/auto_ptr.h \
   /usr/include/c++/13/backward/binders.h \
   /usr/include/c++/13/bit \
@@ -38,7 +40,9 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/bits/allocated_ptr.h \
   /usr/include/c++/13/bits/allocator.h \
   /usr/include/c++/13/bits/atomic_base.h \
+  /usr/include/c++/13/bits/atomic_futex.h \
   /usr/include/c++/13/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/13/bits/atomic_timed_wait.h \
   /usr/include/c++/13/bits/atomic_wait.h \
   /usr/include/c++/13/bits/basic_ios.h \
   /usr/include/c++/13/bits/basic_ios.tcc \
@@ -99,6 +103,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/bits/ranges_util.h \
   /usr/include/c++/13/bits/refwrap.h \
   /usr/include/c++/13/bits/requires_hosted.h \
+  /usr/include/c++/13/bits/semaphore_base.h \
   /usr/include/c++/13/bits/shared_ptr.h \
   /usr/include/c++/13/bits/shared_ptr_atomic.h \
   /usr/include/c++/13/bits/shared_ptr_base.h \
@@ -106,6 +111,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/bits/std_abs.h \
   /usr/include/c++/13/bits/std_function.h \
   /usr/include/c++/13/bits/std_mutex.h \
+  /usr/include/c++/13/bits/std_thread.h \
   /usr/include/c++/13/bits/stl_algo.h \
   /usr/include/c++/13/bits/stl_algobase.h \
   /usr/include/c++/13/bits/stl_bvector.h \
@@ -128,7 +134,9 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/bits/streambuf_iterator.h \
   /usr/include/c++/13/bits/string_view.tcc \
   /usr/include/c++/13/bits/stringfwd.h \
+  /usr/include/c++/13/bits/this_thread_sleep.h \
   /usr/include/c++/13/bits/uniform_int_dist.h \
+  /usr/include/c++/13/bits/unique_lock.h \
   /usr/include/c++/13/bits/unique_ptr.h \
   /usr/include/c++/13/bits/unordered_map.h \
   /usr/include/c++/13/bits/uses_allocator.h \
@@ -143,6 +151,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/clocale \
   /usr/include/c++/13/compare \
   /usr/include/c++/13/concepts \
+  /usr/include/c++/13/condition_variable \
   /usr/include/c++/13/cstddef \
   /usr/include/c++/13/cstdint \
   /usr/include/c++/13/cstdio \
@@ -162,6 +171,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/ext/type_traits.h \
   /usr/include/c++/13/format \
   /usr/include/c++/13/functional \
+  /usr/include/c++/13/future \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/iomanip \
   /usr/include/c++/13/ios \
@@ -171,6 +181,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/locale \
   /usr/include/c++/13/map \
   /usr/include/c++/13/memory \
+  /usr/include/c++/13/mutex \
   /usr/include/c++/13/new \
   /usr/include/c++/13/numbers \
   /usr/include/c++/13/optional \
@@ -179,9 +190,11 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/c++/13/pstl/glue_memory_defs.h \
   /usr/include/c++/13/pstl/pstl_config.h \
   /usr/include/c++/13/ratio \
+  /usr/include/c++/13/semaphore \
   /usr/include/c++/13/span \
   /usr/include/c++/13/sstream \
   /usr/include/c++/13/stdexcept \
+  /usr/include/c++/13/stop_token \
   /usr/include/c++/13/streambuf \
   /usr/include/c++/13/string \
   /usr/include/c++/13/string_view \
@@ -210,6 +223,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/locale.h \
   /usr/include/pthread.h \
   /usr/include/sched.h \
+  /usr/include/semaphore.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
   /usr/include/stdio.h \
@@ -250,6 +264,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
   /usr/include/x86_64-linux-gnu/bits/sched.h \
   /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/semaphore.h \
   /usr/include/x86_64-linux-gnu/bits/setjmp.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
@@ -318,6 +333,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
   /usr/include/x86_64-linux-gnu/sys/syscall.h \
+  /usr/include/x86_64-linux-gnu/sys/time.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
@@ -331,6 +347,8 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h:
 
 /usr/include/x86_64-linux-gnu/sys/types.h:
+
+/usr/include/x86_64-linux-gnu/sys/time.h:
 
 /usr/include/x86_64-linux-gnu/sys/single_threaded.h:
 
@@ -410,13 +428,37 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/x86_64-linux-gnu/bits/syscall.h:
 
-/usr/include/c++/13/bits/max_size_type.h:
+/usr/include/x86_64-linux-gnu/bits/struct_rwlock.h:
+
+/usr/include/x86_64-linux-gnu/bits/timex.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdio_lim.h:
+
+/usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdint-uintn.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdint-least.h:
+
+/usr/include/x86_64-linux-gnu/bits/semaphore.h:
+
+/usr/include/x86_64-linux-gnu/bits/time.h:
+
+/usr/include/x86_64-linux-gnu/bits/select.h:
+
+/usr/include/x86_64-linux-gnu/bits/sched.h:
+
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
+
+/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
+
+/usr/include/c++/13/bits/stl_relops.h:
 
 /usr/include/c++/13/bits/stl_map.h:
 
 /usr/include/c++/13/locale:
-
-/usr/include/c++/13/bits/stl_relops.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_sched_param.h:
 
@@ -452,17 +494,11 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/c++/13/bits/shared_ptr.h:
 
-/usr/include/x86_64-linux-gnu/bits/thread-shared-types.h:
-
-/usr/include/c++/13/bits/string_view.tcc:
+/usr/include/c++/13/bits/semaphore_base.h:
 
 /usr/include/c++/13/bits/locale_facets.tcc:
 
 /usr/include/c++/13/bits/refwrap.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h:
-
-/usr/include/c++/13/bits/ranges_base.h:
 
 /usr/include/c++/13/bits/ranges_algobase.h:
 
@@ -498,6 +534,10 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/c++/13/bits/stl_function.h:
 
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
+
+/usr/include/c++/13/bits/utility.h:
+
 /usr/include/c++/13/bits/move.h:
 
 /usr/include/c++/13/bits/mofunc_impl.h:
@@ -511,6 +551,8 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 /usr/include/c++/13/bits/memoryfwd.h:
 
 /home/vboxuser/Desktop/CHAT/domain/include/events.hpp:
+
+/usr/include/c++/13/bits/max_size_type.h:
 
 /usr/include/c++/13/bits/move_only_function.h:
 
@@ -534,6 +576,8 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/c++/13/bits/ios_base.h:
 
+/usr/include/c++/13/bits/this_thread_sleep.h:
+
 /usr/include/c++/13/bits/invoke.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h:
@@ -543,6 +587,26 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 /usr/include/x86_64-linux-gnu/bits/types/error_t.h:
 
 /usr/include/c++/13/bits/hashtable.h:
+
+/usr/include/errno.h:
+
+/usr/include/x86_64-linux-gnu/gnu/stubs-64.h:
+
+/usr/include/c++/13/bits/node_handle.h:
+
+/usr/include/c++/13/bits/exception_ptr.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
+
+/usr/include/c++/13/bits/stl_multimap.h:
+
+/usr/include/c++/13/bits/locale_conv.h:
+
+/usr/include/c++/13/bits/istream.tcc:
+
+/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+
+/usr/include/c++/13/bits/exception_defines.h:
 
 /usr/include/c++/13/bits/stl_iterator_base_funcs.h:
 
@@ -582,25 +646,31 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /home/vboxuser/Desktop/CHAT/domain/include/message_body.hpp:
 
+/usr/include/x86_64-linux-gnu/bits/struct_mutex.h:
+
+/home/vboxuser/Desktop/CHAT/domain/include/ichat_store.hpp:
+
+/usr/include/c++/13/system_error:
+
+/usr/include/c++/13/compare:
+
 /home/vboxuser/Desktop/CHAT/application/src/chat_app.cpp:
-
-/usr/include/c++/13/bits/basic_string.h:
-
-/usr/include/libintl.h:
 
 /usr/include/c++/13/bits/chrono_io.h:
 
 /home/vboxuser/Desktop/CHAT/application/include/command_registry.hpp:
 
-/usr/include/x86_64-linux-gnu/bits/endianness.h:
+/usr/include/c++/13/optional:
 
-/usr/include/c++/13/bits/chrono.h:
-
-/home/vboxuser/Desktop/CHAT/application/include/chat_app.hpp:
+/usr/include/c++/13/bits/vector.tcc:
 
 /usr/include/c++/13/variant:
 
 /usr/include/c++/13/bits/predefined_ops.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
+
+/usr/include/c++/13/condition_variable:
 
 /usr/include/c++/13/iosfwd:
 
@@ -612,23 +682,7 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/features-time64.h:
 
-/usr/include/c++/13/backward/auto_ptr.h:
-
-/home/vboxuser/Desktop/CHAT/domain/include/event_envelope.hpp:
-
-/usr/include/x86_64-linux-gnu/bits/struct_rwlock.h:
-
-/usr/include/c++/13/ostream:
-
-/usr/include/c++/13/bits/locale_facets_nonio.h:
-
-/usr/include/x86_64-linux-gnu/bits/confname.h:
-
 /usr/include/c++/13/bits/cpp_type_traits.h:
-
-/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
-
-/usr/include/c++/13/bits/exception_defines.h:
 
 /usr/include/asm-generic/posix_types.h:
 
@@ -638,15 +692,19 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/c++/13/bits/alloc_traits.h:
 
+/usr/include/c++/13/bits/functional_hash.h:
+
+/home/vboxuser/Desktop/CHAT/domain/include/message_factory.hpp:
+
+/usr/include/x86_64-linux-gnu/bits/thread-shared-types.h:
+
+/usr/include/c++/13/bits/string_view.tcc:
+
 /usr/include/c++/13/bits/cxxabi_forced.h:
 
 /home/vboxuser/Desktop/CHAT/domain/include/event_serializer.hpp:
 
 /usr/include/c++/13/bits/sstream.tcc:
-
-/usr/include/c++/13/bits/streambuf_iterator.h:
-
-/home/vboxuser/Desktop/CHAT/application/include/lexer.hpp:
 
 /usr/include/c++/13/bits/stl_vector.h:
 
@@ -658,59 +716,61 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /home/vboxuser/Desktop/CHAT/domain/include/chat_errors.hpp:
 
+/home/vboxuser/Desktop/CHAT/application/include/chat_app.hpp:
+
+/home/vboxuser/Desktop/CHAT/application/include/ports/archiver.hpp:
+
+/usr/include/c++/13/bits/requires_hosted.h:
+
+/usr/include/x86_64-linux-gnu/bits/floatn-common.h:
+
+/usr/include/c++/13/bits/atomic_futex.h:
+
 /usr/include/c++/13/bits/ranges_cmp.h:
 
 /usr/include/asm-generic/int-ll64.h:
 
-/home/vboxuser/Desktop/CHAT/domain/include/message_factory.hpp:
+/usr/include/c++/13/bits/basic_string.h:
 
-/usr/include/c++/13/bits/functional_hash.h:
+/usr/include/libintl.h:
 
-/usr/include/errno.h:
+/usr/include/c++/13/bits/chrono.h:
 
-/usr/include/x86_64-linux-gnu/bits/struct_mutex.h:
+/usr/include/x86_64-linux-gnu/bits/endianness.h:
 
-/home/vboxuser/Desktop/CHAT/domain/include/ichat_store.hpp:
+/usr/include/c++/13/atomic:
 
-/usr/include/c++/13/system_error:
+/usr/include/c++/13/bits/atomic_lockfree_defines.h:
 
-/usr/include/c++/13/compare:
+/usr/include/x86_64-linux-gnu/asm/errno.h:
 
-/usr/include/c++/13/bits/iterator_concepts.h:
+/usr/include/c++/13/bits/basic_string.tcc:
 
-/usr/include/c++/13/bits/stringfwd.h:
+/usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
+/usr/include/c++/13/bits/charconv.h:
 
-/usr/include/c++/13/bits/stl_multimap.h:
+/usr/include/c++/13/cstdio:
 
-/usr/include/c++/13/bits/locale_conv.h:
+/home/vboxuser/Desktop/CHAT/domain/include/event_envelope.hpp:
 
-/usr/include/c++/13/bits/istream.tcc:
-
-/usr/include/c++/13/bits/exception_ptr.h:
-
-/usr/include/c++/13/bits/vector.tcc:
-
-/usr/include/c++/13/optional:
-
-/usr/include/c++/13/bits/uniform_int_dist.h:
-
-/usr/include/c++/13/bits/locale_classes.tcc:
+/usr/include/c++/13/backward/auto_ptr.h:
 
 /usr/include/x86_64-linux-gnu/bits/long-double.h:
 
 /usr/include/c++/13/bits/algorithmfwd.h:
-
-/usr/include/x86_64-linux-gnu/gnu/stubs-64.h:
-
-/usr/include/c++/13/bits/node_handle.h:
 
 /usr/include/c++/13/bits/align.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h:
 
 /usr/include/c++/13/bits/unique_ptr.h:
+
+/usr/include/c++/13/semaphore:
+
+/usr/include/c++/13/bit:
+
+/usr/include/c++/13/bits/allocated_ptr.h:
 
 /usr/include/x86_64-linux-gnu/sys/syscall.h:
 
@@ -722,21 +782,11 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/linux/stddef.h:
 
-/usr/include/c++/13/bits/atomic_lockfree_defines.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h:
 
-/usr/include/x86_64-linux-gnu/asm/errno.h:
+/usr/include/c++/13/bits/ranges_base.h:
 
-/usr/include/c++/13/bits/allocated_ptr.h:
-
-/usr/include/c++/13/bit:
-
-/usr/include/c++/13/bits/basic_string.tcc:
-
-/usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
-
-/usr/include/c++/13/bits/charconv.h:
-
-/usr/include/c++/13/cstdio:
+/usr/include/c++/13/bits/atomic_timed_wait.h:
 
 /usr/include/alloca.h:
 
@@ -766,19 +816,47 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/c++/13/streambuf:
 
-/usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
-
 /usr/include/c++/13/bits/cxxabi_init_exception.h:
 
 /usr/include/c++/13/typeinfo:
 
-/usr/include/c++/13/cerrno:
+/usr/include/x86_64-linux-gnu/bits/setjmp.h:
 
-/usr/include/x86_64-linux-gnu/bits/stdint-least.h:
+/usr/include/time.h:
+
+/usr/include/x86_64-linux-gnu/bits/getopt_posix.h:
+
+/home/vboxuser/Desktop/CHAT/application/include/lexer.hpp:
+
+/usr/include/c++/13/bits/streambuf_iterator.h:
+
+/usr/include/c++/13/ostream:
+
+/usr/include/c++/13/bits/locale_facets_nonio.h:
+
+/usr/include/x86_64-linux-gnu/bits/confname.h:
+
+/usr/include/c++/13/bits/iterator_concepts.h:
+
+/usr/include/c++/13/bits/stringfwd.h:
+
+/usr/include/c++/13/bits/locale_classes.tcc:
+
+/usr/include/c++/13/bits/uniform_int_dist.h:
+
+/usr/include/c++/13/bits/unique_lock.h:
+
+/usr/include/c++/13/mutex:
+
+/usr/include/c++/13/cerrno:
 
 /usr/include/c++/13/backward/binders.h:
 
 /usr/include/c++/13/charconv:
+
+/usr/include/x86_64-linux-gnu/bits/posix_opt.h:
+
+/usr/include/c++/13/climits:
 
 /usr/include/c++/13/concepts:
 
@@ -812,10 +890,6 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
 
-/usr/include/c++/13/bits/utility.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
-
 /usr/include/c++/13/ext/alloc_traits.h:
 
 /usr/include/c++/13/new:
@@ -836,13 +910,13 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/unistd.h:
 
-/usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
-
-/usr/include/x86_64-linux-gnu/bits/stdint-uintn.h:
-
 /usr/include/c++/13/functional:
+
+/usr/include/c++/13/bits/std_thread.h:
+
+/usr/include/limits.h:
+
+/usr/include/c++/13/initializer_list:
 
 /usr/include/c++/13/ios:
 
@@ -861,6 +935,8 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 /usr/include/c++/13/sstream:
 
 /usr/include/c++/13/stdexcept:
+
+/usr/include/c++/13/stop_token:
 
 /usr/include/x86_64-linux-gnu/bits/stdint-intn.h:
 
@@ -882,19 +958,15 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/c++/13/bits/atomic_wait.h:
 
+/usr/include/c++/13/future:
+
 /usr/include/features.h:
-
-/usr/include/c++/13/initializer_list:
-
-/usr/include/limits.h:
 
 /usr/include/linux/close_range.h:
 
 /usr/include/c++/13/debug/debug.h:
 
 /usr/include/linux/errno.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
 
 /usr/include/c++/13/ratio:
 
@@ -920,6 +992,8 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/sched.h:
 
+/usr/include/semaphore.h:
+
 /usr/include/stdlib.h:
 
 /usr/include/c++/13/cwctype:
@@ -940,34 +1014,8 @@ CMakeFiles/application.dir/application/src/chat_app.cpp.o: /home/vboxuser/Deskto
 
 /usr/include/x86_64-linux-gnu/bits/endian.h:
 
-/usr/include/c++/13/bits/requires_hosted.h:
-
-/usr/include/x86_64-linux-gnu/bits/floatn-common.h:
-
 /usr/include/x86_64-linux-gnu/bits/getopt_core.h:
 
 /usr/include/x86_64-linux-gnu/bits/local_lim.h:
 
 /usr/include/x86_64-linux-gnu/bits/locale.h:
-
-/usr/include/c++/13/climits:
-
-/usr/include/x86_64-linux-gnu/bits/posix_opt.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
-
-/usr/include/x86_64-linux-gnu/bits/sched.h:
-
-/usr/include/x86_64-linux-gnu/bits/time.h:
-
-/usr/include/x86_64-linux-gnu/bits/select.h:
-
-/usr/include/time.h:
-
-/usr/include/x86_64-linux-gnu/bits/getopt_posix.h:
-
-/usr/include/x86_64-linux-gnu/bits/setjmp.h:
-
-/usr/include/x86_64-linux-gnu/bits/timex.h:
-
-/usr/include/x86_64-linux-gnu/bits/stdio_lim.h:

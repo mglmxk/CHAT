@@ -22,7 +22,9 @@ pkg_check_modules(RDKAFKA REQUIRED IMPORTED_TARGET rdkafka)
 
 add_library(infrastructure STATIC
     infrastructure/src/composition_root.cpp
-    infrastructure/src/kafka_producer.cpp)
+    infrastructure/src/kafka_producer.cpp
+    infrastructure/src/sharded_engine.cpp
+    infrastructure/src/session_reaper.cpp)
 target_include_directories(infrastructure PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/infrastructure/include)
 target_link_libraries(infrastructure PUBLIC application domain PRIVATE PkgConfig::RDKAFKA)
 
@@ -47,3 +49,26 @@ add_custom_target(check_layers
     COMMAND bash -c "! grep -rniE 'kafka|rdkafka' ${CMAKE_SOURCE_DIR}/domain ${CMAKE_SOURCE_DIR}/application"
     COMMAND ${CMAKE_COMMAND} -E echo "OK: ядро не знает о брокере"
     VERBATIM)
+
+add_executable(deadlock_demo apps/deadlock_demo.cpp)
+target_link_libraries(deadlock_demo PRIVATE infrastructure)
+
+add_executable(deadlock_test tests/deadlock_test.cpp)
+target_link_libraries(deadlock_test PRIVATE infrastructure)
+add_test(NAME deadlock COMMAND deadlock_test)
+
+add_executable(thread_pool_test tests/thread_pool_test.cpp)
+target_link_libraries(thread_pool_test PRIVATE infrastructure)
+add_test(NAME thread_pool COMMAND thread_pool_test)
+
+add_executable(session_reaper_test tests/session_reaper_test.cpp)
+target_link_libraries(session_reaper_test PRIVATE infrastructure)
+add_test(NAME session_reaper COMMAND session_reaper_test)
+
+add_executable(archive_test tests/archive_test.cpp)
+target_link_libraries(archive_test PRIVATE infrastructure)
+add_test(NAME archive COMMAND archive_test)
+
+add_executable(benchmark_mt apps/benchmark_mt.cpp)
+target_link_libraries(benchmark_mt PRIVATE infrastructure)
+target_compile_options(benchmark_mt PRIVATE -O2)

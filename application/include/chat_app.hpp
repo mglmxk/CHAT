@@ -4,6 +4,7 @@
 #include "ports/presenter.hpp"
 #include "ports/event_publisher.hpp"
 #include "ports/clock.hpp"
+#include "ports/archiver.hpp"
 #include "command_registry.hpp"
 #include "command_catalog.hpp"
 #include <string>
@@ -12,9 +13,9 @@
 class ChatApp {
 public:
     ChatApp(IChatStore& store, MessageFactory& factory, IPresenter& ui,
-            IEventPublisher& events, IClock& clock);
+            IEventPublisher& events, IClock& clock, IArchiver& archiver);
     void execute(const std::string& line);
-
+    void poll();
 private:
     CommandRegistry registry_;
     std::unique_ptr<CommandCatalog> catalog_;

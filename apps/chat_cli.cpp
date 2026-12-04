@@ -27,6 +27,7 @@ static void print_help() {
     std::cout << Colors::CYAN << "  /nick имя" << Colors::RESET << "                 - Сменить ник\n";
     std::cout << Colors::CYAN << "  /kick #room имя" << Colors::RESET << "           - Выгнать (UserLeft)\n";
     std::cout << Colors::CYAN << "  /help /exit" << Colors::RESET << "\n\n";
+        std::cout << Colors::CYAN << "  /archive #room файл" << Colors::RESET << "   - Выгрузить историю (асинхронно)\n";
 }
 
 int main(int argc, char* argv[]) {
@@ -54,6 +55,7 @@ int main(int argc, char* argv[]) {
         if (line == "/exit" || line == "exit") break;
         if (line == "/help" || line == "help") { print_help(); continue; }
         c.app->execute(line);
+        c.app->poll();
         std::cout << "\n";
     }
     std::cout << Colors::YELLOW << "👋 До свидания!\n" << Colors::RESET;

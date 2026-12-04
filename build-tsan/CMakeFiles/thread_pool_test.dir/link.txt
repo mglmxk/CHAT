@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=thread -pthread -g -O1 -g -fsanitize=thread -pthread -Wl,--dependency-file=CMakeFiles/thread_pool_test.dir/link.d CMakeFiles/thread_pool_test.dir/tests/thread_pool_test.cpp.o -o thread_pool_test  libinfrastructure.a libapplication.a libdomain.a /usr/lib/x86_64-linux-gnu/librdkafka.so

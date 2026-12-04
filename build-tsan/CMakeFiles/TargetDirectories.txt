@@ -1,0 +1,17 @@
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/domain.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/application.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/infrastructure.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/chat_cli.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/chat_tail.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/benchmark.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/chat_tests.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/check_layers.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/deadlock_demo.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/deadlock_test.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/thread_pool_test.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/session_reaper_test.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/archive_test.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/benchmark_mt.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/test.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/edit_cache.dir
+/home/vboxuser/Desktop/CHAT/build-tsan/CMakeFiles/rebuild_cache.dir

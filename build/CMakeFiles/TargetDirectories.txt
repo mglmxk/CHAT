@@ -6,6 +6,12 @@
 /home/vboxuser/Desktop/CHAT/build/CMakeFiles/benchmark.dir
 /home/vboxuser/Desktop/CHAT/build/CMakeFiles/chat_tests.dir
 /home/vboxuser/Desktop/CHAT/build/CMakeFiles/check_layers.dir
+/home/vboxuser/Desktop/CHAT/build/CMakeFiles/deadlock_demo.dir
+/home/vboxuser/Desktop/CHAT/build/CMakeFiles/deadlock_test.dir
+/home/vboxuser/Desktop/CHAT/build/CMakeFiles/thread_pool_test.dir
+/home/vboxuser/Desktop/CHAT/build/CMakeFiles/session_reaper_test.dir
+/home/vboxuser/Desktop/CHAT/build/CMakeFiles/archive_test.dir
+/home/vboxuser/Desktop/CHAT/build/CMakeFiles/benchmark_mt.dir
 /home/vboxuser/Desktop/CHAT/build/CMakeFiles/test.dir
 /home/vboxuser/Desktop/CHAT/build/CMakeFiles/edit_cache.dir
 /home/vboxuser/Desktop/CHAT/build/CMakeFiles/rebuild_cache.dir

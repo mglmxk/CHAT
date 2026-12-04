@@ -6,9 +6,9 @@
 #include <cstddef>
 
 ChatApp::ChatApp(IChatStore& store, MessageFactory& factory, IPresenter& ui,
-                 IEventPublisher& events, IClock& clock)
+                 IEventPublisher& events, IClock& clock, IArchiver& archiver)
     : ui_(&ui) {
-    catalog_ = std::make_unique<CommandCatalog>(store, factory, ui, events, clock);
+    catalog_ = std::make_unique<CommandCatalog>(store, factory, ui, events, clock, archiver);
     catalog_->install(registry_);
 }
 
@@ -31,3 +31,5 @@ void ChatApp::execute(const std::string& line) {
         ui_->error(e.what());
     }
 }
+
+void ChatApp::poll() { catalog_->poll_archive_results(); }

@@ -105,6 +105,13 @@ struct SilentPresenter final : IPresenter {
     void room_list(const std::vector<std::string>&) override {}
     void history(std::string_view, const std::vector<Message>&) override {}
 };
+struct FakeArchiver final : IArchiver {
+    std::future<size_t> archive(const std::string&, const std::string&) override {
+        std::promise<size_t> p;
+        p.set_value(0);
+        return p.get_future();
+    }
+};
 }
 
 static void run_event_suite(const char* label, IChatStore& store,
@@ -113,7 +120,8 @@ static void run_event_suite(const char* label, IChatStore& store,
     std::cout << "== events: " << label << " ==\n";
     SilentPresenter ui;
     VectorEventPublisher pub;
-    ChatApp app(store, factory, ui, pub, clock);
+    FakeArchiver archiver;
+    ChatApp app(store, factory, ui, pub, clock, archiver);
 
     app.execute("/nick Никита");
     app.execute("/join #ev");

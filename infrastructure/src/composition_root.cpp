@@ -9,6 +9,7 @@
 #include "std_engine.hpp"
 #include "hash_engine.hpp"
 #include <iostream>
+#include "archiver.hpp"
 
 AppComponents build_app(const AppOptions& opt) {
     AppComponents c;
@@ -38,6 +39,9 @@ AppComponents build_app(const AppOptions& opt) {
     c.engine = (opt.engine == "hash")
              ? std::unique_ptr<IChatStore>(std::make_unique<HashEngine>(*c.sink))
              : std::unique_ptr<IChatStore>(std::make_unique<StdEngine>(*c.sink));
-    c.app = std::make_unique<ChatApp>(*c.engine, *c.factory, *c.presenter, *c.publisher, *c.clock);
+    c.pool = std::make_unique<ThreadPool>();             
+    c.archiver = std::make_unique<Archiver>(*c.engine, *c.pool);
+    c.app = std::make_unique<ChatApp>(*c.engine, *c.factory, *c.presenter,
+                                       *c.publisher, *c.clock, *c.archiver);
     return c;
 }

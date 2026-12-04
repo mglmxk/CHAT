@@ -273,6 +273,17 @@ CMakeFiles/chat_tests.dir/tests/scenario_tests.cpp.o: \
  /home/vboxuser/Desktop/CHAT/application/include/ports/presenter.hpp \
  /home/vboxuser/Desktop/CHAT/domain/include/ports/event_publisher.hpp \
  /home/vboxuser/Desktop/CHAT/domain/include/event_envelope.hpp \
+ /home/vboxuser/Desktop/CHAT/application/include/ports/archiver.hpp \
+ /usr/include/c++/13/future /usr/include/c++/13/mutex \
+ /usr/include/c++/13/bits/unique_lock.h \
+ /usr/include/c++/13/condition_variable /usr/include/c++/13/stop_token \
+ /usr/include/c++/13/atomic /usr/include/c++/13/bits/std_thread.h \
+ /usr/include/c++/13/semaphore /usr/include/c++/13/bits/semaphore_base.h \
+ /usr/include/c++/13/bits/atomic_timed_wait.h \
+ /usr/include/c++/13/bits/this_thread_sleep.h \
+ /usr/include/x86_64-linux-gnu/sys/time.h /usr/include/semaphore.h \
+ /usr/include/x86_64-linux-gnu/bits/semaphore.h \
+ /usr/include/c++/13/bits/atomic_futex.h \
  /home/vboxuser/Desktop/CHAT/application/include/command_registry.hpp \
  /home/vboxuser/Desktop/CHAT/application/include/function_traits.hpp \
  /home/vboxuser/Desktop/CHAT/application/include/command_catalog.hpp \

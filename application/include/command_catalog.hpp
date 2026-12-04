@@ -4,15 +4,21 @@
 #include "ports/presenter.hpp"
 #include "ports/event_publisher.hpp"
 #include "ports/clock.hpp"
+#include "ports/archiver.hpp"
 #include "event_serializer.hpp"
 #include "command_registry.hpp"
 #include <string>
+#include <vector>
+#include <future>
+#include <utility>
+#include <chrono>
 
 class CommandCatalog {
 public:
     CommandCatalog(IChatStore& store, MessageFactory& factory, IPresenter& ui,
-                   IEventPublisher& events, IClock& clock)
-        : store_(store), factory_(factory), ui_(ui), events_(events), clock_(clock) {}
+                   IEventPublisher& events, IClock& clock, IArchiver& archiver)
+        : store_(store), factory_(factory), ui_(ui),
+          events_(events), clock_(clock), archiver_(archiver) {}
 
     void install(CommandRegistry& reg) {
         reg.register_command("/join", [this](RoomName r) {
@@ -28,8 +34,8 @@ public:
         reg.register_command("/msg", [this](RoomName r, std::string text) {
             auto m = factory_.text(nick_, text);
             MessagePosted ev{r.str(), m.author(), m.render(), m.id().sequence(), to_ms(m.id().timestamp())};
-            store_.post(r.str(), std::move(m));     
-            events_.publish(to_envelope(ev));        
+            store_.post(r.str(), std::move(m));
+            events_.publish(to_envelope(ev));
             ui_.success("Отправлено в '" + r.str() + "'");
         });
         reg.register_command("/topic", [this](RoomName r, std::string topic) {
@@ -46,6 +52,11 @@ public:
         reg.register_command("/history-by", [this](RoomName r, std::string author) {
             ui_.history(r.str(), store_.history(r.str(), HistoryQuery{author, 0}));
         });
+        reg.register_command("/archive", [this](RoomName r, std::string path) {
+            auto fut = archiver_.archive(r.str(), path);   // подтверждение сразу
+            pending_archives_.emplace_back(r.str(), std::move(fut));
+            ui_.success("Архивация '" + r.str() + "' начата -> " + path);
+        });
         reg.register_command("/rooms", [this]() { ui_.room_list(store_.room_names()); });
         reg.register_command("/who",   [this]() { ui_.room_list(store_.room_names()); });
         reg.register_command("/nick",  [this](std::string n) {
@@ -58,11 +69,30 @@ public:
         });
     }
 
+
+    void poll_archive_results() {
+        for (auto it = pending_archives_.begin(); it != pending_archives_.end();) {
+            if (it->second.wait_for(std::chrono::seconds(0)) == std::future_status::ready) {
+                try {
+                    size_t n = it->second.get();
+                    ui_.success("Архив '" + it->first + "' готов: " + std::to_string(n) + " сообщений");
+                } catch (const std::exception& e) {
+                    ui_.error(std::string("Ошибка архивации: ") + e.what());
+                }
+                it = pending_archives_.erase(it);
+            } else {
+                ++it;
+            }
+        }
+    }
+
 private:
     IChatStore& store_;
     MessageFactory& factory_;
     IPresenter& ui_;
     IEventPublisher& events_;
     IClock& clock_;
+    IArchiver& archiver_;
     std::string nick_ = "Никита";
+    std::vector<std::pair<std::string, std::future<size_t>>> pending_archives_;
 };
