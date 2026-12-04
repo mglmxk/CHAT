@@ -6,9 +6,10 @@
 #include <cstddef>
 
 ChatApp::ChatApp(IChatStore& store, MessageFactory& factory, IPresenter& ui,
-                 IEventPublisher& events, IClock& clock, IArchiver& archiver)
+                 IEventPublisher& events, IClock& clock, IArchiver& archiver,
+                 Metrics* metrics, ConfigStore* config)
     : ui_(&ui) {
-    catalog_ = std::make_unique<CommandCatalog>(store, factory, ui, events, clock, archiver);
+    catalog_ = std::make_unique<CommandCatalog>(store, factory, ui, events, clock, archiver, metrics, config);
     catalog_->install(registry_);
 }
 

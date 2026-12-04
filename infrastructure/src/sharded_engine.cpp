@@ -2,9 +2,9 @@
 #include <algorithm>
 #include <functional>
 
-ShardedEngine::ShardedEngine(ILogSink& sink, size_t shard_count, size_t room_capacity)
+ShardedEngine::ShardedEngine(ILogSink& sink, size_t shard_count, size_t room_capacity, Metrics* metrics)
     : sink_(sink), room_capacity_(room_capacity),
-      shards_(shard_count == 0 ? 1 : shard_count) {}
+      shards_(shard_count == 0 ? 1 : shard_count), metrics_(metrics) {}
 
 size_t ShardedEngine::shard_index(const std::string& room) const {
     return std::hash<std::string>{}(room) % shards_.size();
@@ -15,6 +15,7 @@ void ShardedEngine::create_room(const std::string& name) {
         if (rooms.contains(name)) throw ChatError("Room already exists: '" + name + "'");
         rooms.emplace(name, RoomState(room_capacity_));
     });
+    if (metrics_) metrics_->room_created();   
 }
 
 bool ShardedEngine::room_exists(const std::string& name) const {
@@ -48,7 +49,8 @@ void ShardedEngine::post(const std::string& room, Message msg) {
         if (it == rooms.end()) throw UnknownRoomError(room);
         it->second.post(std::move(msg));
     });
-    sink_.append(line);  
+    sink_.append(line);                       
+    if (metrics_) metrics_->message_delivered();
 }
 
 void ShardedEngine::multi_post(const std::vector<std::string>& rooms, const Message& msg) {
@@ -79,6 +81,8 @@ void ShardedEngine::multi_post(const std::vector<std::string>& rooms, const Mess
         }
         throw;
     }
+    if (metrics_)
+        for (size_t k = 0; k < rooms.size(); ++k) metrics_->message_delivered();
 }
 
 void ShardedEngine::multi_post_naive(const std::vector<std::string>& rooms, const Message& msg) {

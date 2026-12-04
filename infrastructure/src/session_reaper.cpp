@@ -3,9 +3,10 @@
 #include <vector>
 
 SessionReaper::SessionReaper(IChatStore& store, IClock& clock, IEventPublisher& events,
-                             std::chrono::milliseconds interval, std::chrono::milliseconds timeout)
+                             std::chrono::milliseconds interval, std::chrono::milliseconds timeout,
+                             Metrics* metrics)
     : store_(store), clock_(clock), events_(events),
-      interval_(interval), timeout_(timeout),
+      interval_(interval), timeout_(timeout), metrics_(metrics),
       worker_([this](std::stop_token st) { run(st); }) {}
 
 SessionReaper::~SessionReaper() { stop(); }
@@ -39,17 +40,17 @@ void SessionReaper::sweep() {
                     rooms_to_clean.push_back(room);
                 }
                 ++reaped_;
-                it = sessions_.erase(it);   
+                if (metrics_) metrics_->session_reaped();
+                it = sessions_.erase(it);
             } else {
                 ++it;
             }
         }
     }
 
-    
-    for (const auto& e : to_publish) events_.publish(e);
+    for (const auto& e : to_publish) events_.publish(e);   
     for (const auto& r : rooms_to_clean) {
-        try { store_.cleanup_participants(r); } catch (...) { /* комната могла исчезнуть */ }
+        try { store_.cleanup_participants(r); } catch (...) {}
     }
 }
 

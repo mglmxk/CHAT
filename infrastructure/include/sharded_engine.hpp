@@ -3,6 +3,7 @@
 #include "ports/log_sink.hpp"
 #include "room_state.hpp"
 #include "monitor.hpp"
+#include "metrics.hpp"
 #include "chat_errors.hpp"
 #include <map>
 #include <mutex>
@@ -12,7 +13,8 @@
 
 class ShardedEngine final : public IChatStore {
 public:
-    explicit ShardedEngine(ILogSink& sink, size_t shard_count = 8, size_t room_capacity = 100);
+    explicit ShardedEngine(ILogSink& sink, size_t shard_count = 8,
+                           size_t room_capacity = 100, Metrics* metrics = nullptr);
 
     void create_room(const std::string& name) override;
     bool room_exists(const std::string& name) const override;
@@ -46,4 +48,5 @@ private:
     ILogSink& sink_;
     size_t room_capacity_;
     std::vector<Shard> shards_;
+    Metrics* metrics_;
 };

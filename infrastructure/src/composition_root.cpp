@@ -8,8 +8,9 @@
 #include "adapters/kafka_event_publisher.hpp"
 #include "std_engine.hpp"
 #include "hash_engine.hpp"
-#include <iostream>
+#include "sharded_engine.hpp"
 #include "archiver.hpp"
+#include <iostream>
 
 AppComponents build_app(const AppOptions& opt) {
     AppComponents c;
@@ -35,13 +36,21 @@ AppComponents build_app(const AppOptions& opt) {
         c.events_mode = "off";
     }
 
+    c.metrics = std::make_unique<Metrics>();
+    c.config = std::make_unique<ConfigStore>();
     c.factory = std::make_unique<MessageFactory>(*c.clock);
-    c.engine = (opt.engine == "hash")
-             ? std::unique_ptr<IChatStore>(std::make_unique<HashEngine>(*c.sink))
-             : std::unique_ptr<IChatStore>(std::make_unique<StdEngine>(*c.sink));
-    c.pool = std::make_unique<ThreadPool>();             
+
+    if (opt.engine == "sharded")
+        c.engine = std::make_unique<ShardedEngine>(*c.sink, 8, 100, c.metrics.get());
+    else if (opt.engine == "hash")
+        c.engine = std::make_unique<HashEngine>(*c.sink);
+    else
+        c.engine = std::make_unique<StdEngine>(*c.sink);
+
+    c.pool = std::make_unique<ThreadPool>();
     c.archiver = std::make_unique<Archiver>(*c.engine, *c.pool);
     c.app = std::make_unique<ChatApp>(*c.engine, *c.factory, *c.presenter,
-                                       *c.publisher, *c.clock, *c.archiver);
+                                      *c.publisher, *c.clock, *c.archiver,
+                                      c.metrics.get(), c.config.get());
     return c;
 }
