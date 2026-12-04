@@ -1,1 +1,0 @@
-/usr/bin/c++ -fsanitize=thread -pthread -g -O1 -g -fsanitize=thread -pthread -Wl,--dependency-file=CMakeFiles/session_reaper_test.dir/link.d CMakeFiles/session_reaper_test.dir/tests/session_reaper_test.cpp.o -o session_reaper_test  libinfrastructure.a libapplication.a libdomain.a /usr/lib/x86_64-linux-gnu/librdkafka.so

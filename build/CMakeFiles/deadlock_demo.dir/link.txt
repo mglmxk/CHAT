@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/deadlock_demo.dir/link.d CMakeFiles/deadlock_demo.dir/apps/deadlock_demo.cpp.o -o deadlock_demo  libinfrastructure.a libapplication.a libdomain.a /usr/lib/x86_64-linux-gnu/librdkafka.so
