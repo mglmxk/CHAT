@@ -29,7 +29,7 @@ double run(IChatStore& store, SystemClock& clock, int threads, int msgs_per_thre
     for (int t = 0; t < threads; ++t) {
         ts.emplace_back([&, t] {
             MessageFactory f(clock);
-            while (!go.load(std::memory_order_acquire)) { /* ждём общего старта */ }
+            while (!go.load(std::memory_order_acquire)) { /* ожидание общего старта */ }
             for (int i = 0; i < msgs_per_thread; ++i) {
                 const std::string& room = rooms[(t + i) % num_rooms];
                 store.post(room, f.text("u" + std::to_string(t), "m"));
